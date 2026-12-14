@@ -1,0 +1,1177 @@
+customer_id,recency,frequency,monetary,R,F,M,score,segment,churned
+C0000,27,6,729.0,3,3,2,8,Loyal,False
+C0001,37,2,100.19,3,1,1,5,Lost / Low value,False
+C0002,27,10,1307.68,3,4,3,10,Champions,False
+C0003,10,8,2999.6600000000003,4,3,4,11,Champions,False
+C0004,73,8,1255.98,2,3,3,8,Loyal,False
+C0005,4,7,969.13,4,3,3,10,Champions,False
+C0006,6,67,13013.32,4,4,4,12,Champions,False
+C0007,225,2,871.02,1,1,3,5,Lost / Low value,True
+C0008,31,5,601.9,3,2,2,7,Potential,False
+C0009,78,6,1240.0,2,3,3,8,Loyal,False
+C0010,42,9,987.09,3,4,3,10,Champions,False
+C0011,57,3,121.23,2,1,1,4,Lost / Low value,False
+C0012,35,4,425.03999999999996,3,2,2,7,Potential,False
+C0013,15,9,1824.07,4,4,4,12,Champions,False
+C0014,344,1,128.97,1,1,1,3,Lost / Low value,True
+C0015,62,2,269.63,2,1,1,4,Lost / Low value,False
+C0016,352,4,885.8100000000001,1,2,3,6,At Risk,True
+C0017,17,5,881.0,4,2,3,9,Loyal,False
+C0018,24,5,622.4,3,2,2,7,Potential,False
+C0019,79,3,165.48,2,1,1,4,Lost / Low value,False
+C0020,691,1,114.87,1,1,1,3,Lost / Low value,True
+C0021,7,6,1105.77,4,3,3,10,Champions,False
+C0022,173,5,590.93,1,2,2,5,Lost / Low value,False
+C0023,31,5,612.28,3,2,2,7,Potential,False
+C0024,470,2,279.23,1,1,1,3,Lost / Low value,True
+C0025,7,114,17367.65,4,4,4,12,Champions,False
+C0026,209,1,66.96,1,1,1,3,Lost / Low value,True
+C0027,627,2,211.49,1,1,1,3,Lost / Low value,True
+C0028,180,4,865.07,1,2,3,6,At Risk,False
+C0029,54,10,2238.83,3,4,4,11,Champions,False
+C0030,55,24,4491.16,3,4,4,11,Champions,False
+C0031,58,3,548.09,2,1,2,5,Lost / Low value,False
+C0032,2,25,5405.92,4,4,4,12,Champions,False
+C0034,23,4,855.38,3,2,3,8,Loyal,False
+C0035,3,32,5873.88,4,4,4,12,Champions,False
+C0036,153,4,765.33,1,2,3,6,At Risk,False
+C0037,27,7,1549.9,3,3,4,10,Champions,False
+C0038,23,10,1561.23,3,4,4,11,Champions,False
+C0039,93,3,467.96,2,1,2,5,Lost / Low value,False
+C0040,144,6,1171.18,1,3,3,7,At Risk,False
+C0041,146,5,1110.3200000000002,1,2,3,6,At Risk,False
+C0042,50,7,1592.15,3,3,4,10,Champions,False
+C0043,24,5,798.79,3,2,3,8,Loyal,False
+C0044,91,2,137.9,2,1,1,4,Lost / Low value,False
+C0045,364,3,584.61,1,1,2,4,Lost / Low value,True
+C0046,1,12,1542.47,4,4,4,12,Champions,False
+C0047,34,3,594.6800000000001,3,1,2,6,Potential,False
+C0048,35,30,4004.88,3,4,4,11,Champions,False
+C0049,213,5,326.02,1,2,1,4,Lost / Low value,True
+C0050,67,4,759.45,2,2,2,6,At Risk,False
+C0051,8,46,7323.35,4,4,4,12,Champions,False
+C0052,48,18,2019.1200000000001,3,4,4,11,Champions,False
+C0053,10,8,835.1,4,4,3,11,Champions,False
+C0054,36,12,1921.4699999999998,3,4,4,11,Champions,False
+C0055,580,2,420.64,1,1,2,4,Lost / Low value,True
+C0056,4,5,292.48,4,2,1,7,Potential,False
+C0057,62,1,64.12,2,1,1,4,Lost / Low value,False
+C0058,7,11,1643.3400000000001,4,4,4,12,Champions,False
+C0059,37,6,1252.97,3,3,3,9,Loyal,False
+C0060,149,4,628.27,1,2,2,5,Lost / Low value,False
+C0061,208,7,862.03,1,3,3,7,At Risk,True
+C0062,3,6,1028.19,4,3,3,10,Champions,False
+C0063,7,24,3506.13,4,4,4,12,Champions,False
+C0064,2,8,834.86,4,4,3,11,Champions,False
+C0065,178,4,447.66999999999996,1,2,2,5,Lost / Low value,False
+C0066,39,6,489.11,3,3,2,8,Loyal,False
+C0067,71,5,443.11,2,2,2,6,At Risk,False
+C0068,1,5,300.97,4,2,1,7,Potential,False
+C0069,34,5,1011.79,3,2,3,8,Loyal,False
+C0070,6,8,837.63,4,4,3,11,Champions,False
+C0071,50,2,536.84,3,1,2,6,Potential,False
+C0072,7,7,863.0,4,3,3,10,Champions,False
+C0073,17,4,780.81,4,2,3,9,Loyal,False
+C0074,37,3,503.98999999999995,3,1,2,6,Potential,False
+C0075,270,3,228.1,1,1,1,3,Lost / Low value,True
+C0076,339,2,144.49,1,1,1,3,Lost / Low value,True
+C0077,7,10,2708.85,4,4,4,12,Champions,False
+C0078,72,2,638.5899999999999,2,1,2,5,Lost / Low value,False
+C0079,269,3,605.25,1,1,2,4,Lost / Low value,True
+C0080,20,6,820.67,4,3,3,10,Champions,False
+C0081,17,5,696.79,4,2,2,8,Loyal,False
+C0082,414,3,810.7,1,1,3,5,Lost / Low value,True
+C0083,113,3,682.99,2,1,2,5,Lost / Low value,False
+C0084,39,8,1668.66,3,4,4,11,Champions,False
+C0085,341,3,274.09000000000003,1,1,1,3,Lost / Low value,True
+C0086,91,3,1007.76,2,1,3,6,At Risk,False
+C0087,32,5,781.94,3,2,3,8,Loyal,False
+C0088,87,4,277.92,2,2,1,5,Lost / Low value,False
+C0089,481,3,773.2,1,1,3,5,Lost / Low value,True
+C0090,53,2,240.26999999999998,3,1,1,5,Lost / Low value,False
+C0091,313,2,333.0,1,1,1,3,Lost / Low value,True
+C0092,8,12,1310.61,4,4,3,11,Champions,False
+C0093,8,8,1372.92,4,4,4,12,Champions,False
+C0094,17,3,523.99,4,1,2,7,Potential,False
+C0095,345,2,101.03,1,1,1,3,Lost / Low value,True
+C0096,29,5,1138.63,3,2,3,8,Loyal,False
+C0097,30,7,1237.81,3,3,3,9,Loyal,False
+C0098,235,2,394.44,1,1,2,4,Lost / Low value,True
+C0099,3,14,2408.63,4,4,4,12,Champions,False
+C0100,28,17,2353.92,3,4,4,11,Champions,False
+C0101,406,1,27.18,1,1,1,3,Lost / Low value,True
+C0102,138,1,36.99,2,1,1,4,Lost / Low value,False
+C0103,75,3,149.56,2,1,1,4,Lost / Low value,False
+C0104,67,2,226.77,2,1,1,4,Lost / Low value,False
+C0105,412,1,147.3,1,1,1,3,Lost / Low value,True
+C0106,17,4,463.80999999999995,4,2,2,8,Loyal,False
+C0107,1,6,896.11,4,3,3,10,Champions,False
+C0108,54,6,985.4399999999999,3,3,3,9,Loyal,False
+C0109,162,4,626.61,1,2,2,5,Lost / Low value,False
+C0110,466,2,198.26,1,1,1,3,Lost / Low value,True
+C0111,21,8,1559.08,4,4,4,12,Champions,False
+C0112,244,2,587.45,1,1,2,4,Lost / Low value,True
+C0113,1,51,7465.59,4,4,4,12,Champions,False
+C0114,4,3,510.56,4,1,2,7,Potential,False
+C0115,198,6,518.23,1,3,2,6,At Risk,True
+C0116,193,2,136.98,1,1,1,3,Lost / Low value,True
+C0117,242,3,450.49,1,1,2,4,Lost / Low value,True
+C0118,82,5,1315.75,2,2,3,7,At Risk,False
+C0119,226,4,671.03,1,2,2,5,Lost / Low value,True
+C0120,95,8,763.35,2,4,3,9,Loyal,False
+C0121,546,1,156.96,1,1,1,3,Lost / Low value,True
+C0122,6,39,6303.82,4,4,4,12,Champions,False
+C0123,299,2,1352.78,1,1,3,5,Lost / Low value,True
+C0124,4,3,234.36,4,1,1,6,Potential,False
+C0125,1,35,5712.150000000001,4,4,4,12,Champions,False
+C0126,35,2,435.03,3,1,2,6,Potential,False
+C0127,8,26,4729.71,4,4,4,12,Champions,False
+C0128,142,3,353.48,1,1,1,3,Lost / Low value,False
+C0129,5,15,2843.77,4,4,4,12,Champions,False
+C0130,90,6,2447.56,2,3,4,9,Loyal,False
+C0131,30,12,2271.04,3,4,4,11,Champions,False
+C0132,96,5,574.3199999999999,2,2,2,6,At Risk,False
+C0133,52,13,1554.6,3,4,4,11,Champions,False
+C0134,268,4,793.9200000000001,1,2,3,6,At Risk,True
+C0135,388,1,57.1,1,1,1,3,Lost / Low value,True
+C0136,235,2,119.13,1,1,1,3,Lost / Low value,True
+C0137,24,2,426.32000000000005,3,1,2,6,Potential,False
+C0138,34,6,713.44,3,3,2,8,Loyal,False
+C0139,50,6,1661.99,3,3,4,10,Champions,False
+C0140,31,3,227.01999999999998,3,1,1,5,Lost / Low value,False
+C0141,100,5,652.49,2,2,2,6,At Risk,False
+C0142,185,4,560.79,1,2,2,5,Lost / Low value,True
+C0143,42,2,1287.43,3,1,3,7,Potential,False
+C0144,396,3,185.67,1,1,1,3,Lost / Low value,True
+C0145,491,1,55.21,1,1,1,3,Lost / Low value,True
+C0146,24,4,641.05,3,2,2,7,Potential,False
+C0147,32,5,559.48,3,2,2,7,Potential,False
+C0148,58,6,1248.6999999999998,2,3,3,8,Loyal,False
+C0149,24,7,267.49,3,3,1,7,Potential,False
+C0150,43,4,801.96,3,2,3,8,Loyal,False
+C0151,31,6,1281.84,3,3,3,9,Loyal,False
+C0152,102,2,273.07,2,1,1,4,Lost / Low value,False
+C0153,26,8,1994.23,3,4,4,11,Champions,False
+C0154,402,3,341.90999999999997,1,1,1,3,Lost / Low value,True
+C0155,14,6,916.49,4,3,3,10,Champions,False
+C0156,20,8,659.8,4,4,2,10,Champions,False
+C0157,38,11,946.74,3,4,3,10,Champions,False
+C0158,2,7,810.52,4,3,3,10,Champions,False
+C0159,86,7,967.6500000000001,2,3,3,8,Loyal,False
+C0160,41,2,823.5699999999999,3,1,3,7,Potential,False
+C0161,367,1,393.4,1,1,1,3,Lost / Low value,True
+C0162,182,2,327.84000000000003,1,1,1,3,Lost / Low value,True
+C0163,182,3,215.38,1,1,1,3,Lost / Low value,True
+C0164,86,13,3099.0099999999998,2,4,4,10,Champions,False
+C0165,28,23,4322.99,3,4,4,11,Champions,False
+C0166,9,3,743.52,4,1,2,7,Potential,False
+C0167,40,11,1721.0,3,4,4,11,Champions,False
+C0168,14,6,2117.78,4,3,4,11,Champions,False
+C0169,45,5,972.4,3,2,3,8,Loyal,False
+C0170,342,3,661.4100000000001,1,1,2,4,Lost / Low value,True
+C0171,86,2,48.67,2,1,1,4,Lost / Low value,False
+C0172,130,6,1150.54,2,3,3,8,Loyal,False
+C0173,21,10,1141.47,4,4,3,11,Champions,False
+C0174,79,4,526.43,2,2,2,6,At Risk,False
+C0175,90,2,345.79,2,1,1,4,Lost / Low value,False
+C0176,69,4,536.79,2,2,2,6,At Risk,False
+C0177,11,4,220.60999999999999,4,2,1,7,Potential,False
+C0178,226,3,457.51000000000005,1,1,2,4,Lost / Low value,True
+C0179,147,4,1632.18,1,2,4,7,At Risk,False
+C0180,32,6,1098.3600000000001,3,3,3,9,Loyal,False
+C0181,25,6,1174.69,3,3,3,9,Loyal,False
+C0182,25,5,767.92,3,2,3,8,Loyal,False
+C0183,27,7,1870.2,3,3,4,10,Champions,False
+C0184,55,6,1810.63,3,3,4,10,Champions,False
+C0185,38,9,1411.91,3,4,4,11,Champions,False
+C0186,10,12,2870.17,4,4,4,12,Champions,False
+C0187,38,12,1366.68,3,4,4,11,Champions,False
+C0188,271,3,123.77000000000001,1,1,1,3,Lost / Low value,True
+C0189,118,3,424.21999999999997,2,1,2,5,Lost / Low value,False
+C0190,1,210,35199.87,4,4,4,12,Champions,False
+C0191,24,2,115.33000000000001,3,1,1,5,Lost / Low value,False
+C0192,129,4,891.32,2,2,3,7,At Risk,False
+C0193,120,5,1514.8600000000001,2,2,4,8,Loyal,False
+C0194,24,9,1667.8500000000001,3,4,4,11,Champions,False
+C0195,17,3,192.46,4,1,1,6,Potential,False
+C0196,111,6,997.94,2,3,3,8,Loyal,False
+C0197,106,1,642.32,2,1,2,5,Lost / Low value,False
+C0198,12,6,467.61,4,3,2,9,Loyal,False
+C0199,276,1,35.6,1,1,1,3,Lost / Low value,True
+C0200,48,8,894.56,3,4,3,10,Champions,False
+C0201,61,12,1804.88,2,4,4,10,Champions,False
+C0202,5,4,1092.69,4,2,3,9,Loyal,False
+C0203,1,7,743.81,4,3,2,9,Loyal,False
+C0204,79,4,850.02,2,2,3,7,At Risk,False
+C0205,207,7,1148.55,1,3,3,7,At Risk,True
+C0206,3,19,5468.07,4,4,4,12,Champions,False
+C0207,7,5,410.99,4,2,2,8,Loyal,False
+C0208,6,21,2391.6,4,4,4,12,Champions,False
+C0209,55,10,1221.45,3,4,3,10,Champions,False
+C0210,282,1,109.96,1,1,1,3,Lost / Low value,True
+C0211,140,5,506.81,1,2,2,5,Lost / Low value,False
+C0212,10,14,3440.96,4,4,4,12,Champions,False
+C0213,136,10,1593.0700000000002,2,4,4,10,Champions,False
+C0214,68,2,148.47,2,1,1,4,Lost / Low value,False
+C0215,175,6,1459.1599999999999,1,3,4,8,Loyal,False
+C0216,4,26,4377.14,4,4,4,12,Champions,False
+C0217,102,4,597.5,2,2,2,6,At Risk,False
+C0218,32,7,701.46,3,3,2,8,Loyal,False
+C0219,80,2,387.0,2,1,1,4,Lost / Low value,False
+C0221,85,6,553.46,2,3,2,7,At Risk,False
+C0222,224,3,1127.24,1,1,3,5,Lost / Low value,True
+C0223,14,4,536.8399999999999,4,2,2,8,Loyal,False
+C0224,131,2,344.7,2,1,1,4,Lost / Low value,False
+C0225,23,3,627.52,3,1,2,6,Potential,False
+C0226,13,7,1892.29,4,3,4,11,Champions,False
+C0227,3,7,1242.1,4,3,3,10,Champions,False
+C0228,247,2,212.78,1,1,1,3,Lost / Low value,True
+C0229,162,7,1393.8000000000002,1,3,4,8,Loyal,False
+C0230,43,7,597.11,3,3,2,8,Loyal,False
+C0232,36,5,496.38,3,2,2,7,Potential,False
+C0233,199,3,1214.51,1,1,3,5,Lost / Low value,True
+C0234,21,10,1315.38,4,4,3,11,Champions,False
+C0235,398,1,18.53,1,1,1,3,Lost / Low value,True
+C0236,54,3,525.49,3,1,2,6,Potential,False
+C0237,20,14,1718.29,4,4,4,12,Champions,False
+C0238,9,14,2492.74,4,4,4,12,Champions,False
+C0239,2,2,146.8,4,1,1,6,Potential,False
+C0240,216,2,176.37,1,1,1,3,Lost / Low value,True
+C0241,14,27,4270.82,4,4,4,12,Champions,False
+C0242,14,12,1556.77,4,4,4,12,Champions,False
+C0243,48,17,3366.17,3,4,4,11,Champions,False
+C0244,39,10,1493.39,3,4,4,11,Champions,False
+C0245,78,9,1800.8,2,4,4,10,Champions,False
+C0246,100,6,1467.79,2,3,4,9,Loyal,False
+C0247,167,3,532.41,1,1,2,4,Lost / Low value,False
+C0248,36,7,883.76,3,3,3,9,Loyal,False
+C0249,42,4,915.8599999999999,3,2,3,8,Loyal,False
+C0250,88,3,97.24,2,1,1,4,Lost / Low value,False
+C0251,15,4,640.8100000000001,4,2,2,8,Loyal,False
+C0252,428,6,1640.67,1,3,4,8,Loyal,True
+C0253,12,8,1280.97,4,4,3,11,Champions,False
+C0254,258,1,134.01,1,1,1,3,Lost / Low value,True
+C0255,78,4,384.33,2,2,1,5,Lost / Low value,False
+C0256,122,3,332.7,2,1,1,4,Lost / Low value,False
+C0257,4,7,2079.8,4,3,4,11,Champions,False
+C0258,62,2,576.05,2,1,2,5,Lost / Low value,False
+C0259,117,5,556.84,2,2,2,6,At Risk,False
+C0260,134,4,699.6500000000001,2,2,2,6,At Risk,False
+C0261,178,1,294.15,1,1,1,3,Lost / Low value,False
+C0262,433,2,335.77,1,1,1,3,Lost / Low value,True
+C0263,21,3,446.25,4,1,2,7,Potential,False
+C0264,117,5,485.74,2,2,2,6,At Risk,False
+C0265,477,1,140.26,1,1,1,3,Lost / Low value,True
+C0266,40,5,733.8399999999999,3,2,2,7,Potential,False
+C0267,5,5,878.3300000000002,4,2,3,9,Loyal,False
+C0268,73,10,2500.43,2,4,4,10,Champions,False
+C0269,39,3,515.13,3,1,2,6,Potential,False
+C0270,118,9,1288.38,2,4,3,9,Loyal,False
+C0271,34,7,2309.25,3,3,4,10,Champions,False
+C0272,44,4,397.5,3,2,2,7,Potential,False
+C0273,10,4,1294.99,4,2,3,9,Loyal,False
+C0274,91,2,560.3,2,1,2,5,Lost / Low value,False
+C0275,22,3,295.61,3,1,1,5,Lost / Low value,False
+C0276,168,3,580.0600000000001,1,1,2,4,Lost / Low value,False
+C0277,6,6,909.5899999999999,4,3,3,10,Champions,False
+C0278,97,7,2513.55,2,3,4,9,Loyal,False
+C0279,134,2,43.77,2,1,1,4,Lost / Low value,False
+C0280,14,5,1780.3999999999999,4,2,4,10,Champions,False
+C0281,66,12,2017.44,2,4,4,10,Champions,False
+C0282,157,6,736.59,1,3,2,6,At Risk,False
+C0283,89,8,1380.92,2,4,4,10,Champions,False
+C0284,10,12,1792.56,4,4,4,12,Champions,False
+C0285,87,10,2034.3999999999999,2,4,4,10,Champions,False
+C0286,95,6,834.59,2,3,3,8,Loyal,False
+C0287,7,5,670.63,4,2,2,8,Loyal,False
+C0288,201,4,676.6,1,2,2,5,Lost / Low value,True
+C0289,59,7,1025.8899999999999,2,3,3,8,Loyal,False
+C0290,53,15,2666.09,3,4,4,11,Champions,False
+C0291,1,23,2928.4500000000003,4,4,4,12,Champions,False
+C0292,29,2,70.97,3,1,1,5,Lost / Low value,False
+C0294,12,4,730.3199999999999,4,2,2,8,Loyal,False
+C0295,41,6,763.13,3,3,3,9,Loyal,False
+C0296,194,1,19.65,1,1,1,3,Lost / Low value,True
+C0297,40,11,1007.38,3,4,3,10,Champions,False
+C0298,24,6,1499.03,3,3,4,10,Champions,False
+C0299,78,4,785.62,2,2,3,7,At Risk,False
+C0300,11,6,410.47,4,3,2,9,Loyal,False
+C0301,53,3,346.37,3,1,1,5,Lost / Low value,False
+C0302,115,4,232.33999999999997,2,2,1,5,Lost / Low value,False
+C0303,15,6,738.58,4,3,2,9,Loyal,False
+C0304,2,2,997.75,4,1,3,8,Loyal,False
+C0305,146,3,388.89,1,1,1,3,Lost / Low value,False
+C0306,106,4,624.0500000000001,2,2,2,6,At Risk,False
+C0307,34,3,585.04,3,1,2,6,Potential,False
+C0308,5,33,5587.43,4,4,4,12,Champions,False
+C0309,35,3,632.46,3,1,2,6,Potential,False
+C0310,35,5,822.06,3,2,3,8,Loyal,False
+C0311,21,7,1112.96,4,3,3,10,Champions,False
+C0312,1,4,194.79000000000002,4,2,1,7,Potential,False
+C0313,108,5,1083.42,2,2,3,7,At Risk,False
+C0314,59,5,1261.3799999999999,2,2,3,7,At Risk,False
+C0315,61,3,933.72,2,1,3,6,At Risk,False
+C0316,60,7,983.08,2,3,3,8,Loyal,False
+C0317,162,4,565.11,1,2,2,5,Lost / Low value,False
+C0318,43,16,2584.66,3,4,4,11,Champions,False
+C0319,30,5,802.36,3,2,3,8,Loyal,False
+C0320,57,4,1068.1100000000001,2,2,3,7,At Risk,False
+C0321,103,4,849.85,2,2,3,7,At Risk,False
+C0322,199,3,919.5,1,1,3,5,Lost / Low value,True
+C0323,161,1,113.6,1,1,1,3,Lost / Low value,False
+C0324,59,8,1982.76,2,4,4,10,Champions,False
+C0325,165,7,1111.23,1,3,3,7,At Risk,False
+C0326,5,9,1454.68,4,4,4,12,Champions,False
+C0327,4,10,2195.1,4,4,4,12,Champions,False
+C0328,51,9,1493.79,3,4,4,11,Champions,False
+C0329,262,2,355.22,1,1,1,3,Lost / Low value,True
+C0330,109,3,1088.41,2,1,3,6,At Risk,False
+C0331,93,6,700.84,2,3,2,7,At Risk,False
+C0333,13,10,1249.68,4,4,3,11,Champions,False
+C0334,25,6,985.66,3,3,3,9,Loyal,False
+C0335,70,8,1334.44,2,4,3,9,Loyal,False
+C0336,57,10,1900.84,2,4,4,10,Champions,False
+C0337,48,1,469.58,3,1,2,6,Potential,False
+C0338,114,5,2084.36,2,2,4,8,Loyal,False
+C0339,105,4,468.40999999999997,2,2,2,6,At Risk,False
+C0340,9,5,606.5699999999999,4,2,2,8,Loyal,False
+C0341,212,2,582.11,1,1,2,4,Lost / Low value,True
+C0342,2,11,1260.48,4,4,3,11,Champions,False
+C0343,426,2,580.7,1,1,2,4,Lost / Low value,True
+C0344,123,10,1129.8799999999999,2,4,3,9,Loyal,False
+C0345,55,14,2187.8,3,4,4,11,Champions,False
+C0346,85,17,2301.14,2,4,4,10,Champions,False
+C0347,29,1,47.12,3,1,1,5,Lost / Low value,False
+C0348,53,10,1619.17,3,4,4,11,Champions,False
+C0349,151,7,1641.1,1,3,4,8,Loyal,False
+C0350,110,4,622.06,2,2,2,6,At Risk,False
+C0351,259,4,430.9,1,2,2,5,Lost / Low value,True
+C0352,44,4,771.78,3,2,3,8,Loyal,False
+C0353,13,9,1167.66,4,4,3,11,Champions,False
+C0354,47,1,627.7,3,1,2,6,Potential,False
+C0355,6,6,741.55,4,3,2,9,Loyal,False
+C0356,3,36,5599.68,4,4,4,12,Champions,False
+C0357,60,9,1277.02,2,4,3,9,Loyal,False
+C0358,56,4,1308.81,3,2,3,8,Loyal,False
+C0359,68,3,83.03999999999999,2,1,1,4,Lost / Low value,False
+C0360,23,8,1328.3700000000001,3,4,3,10,Champions,False
+C0361,24,4,308.98,3,2,1,6,Potential,False
+C0362,52,6,950.26,3,3,3,9,Loyal,False
+C0363,99,7,1223.93,2,3,3,8,Loyal,False
+C0364,49,5,1813.78,3,2,4,9,Loyal,False
+C0365,122,3,318.6,2,1,1,4,Lost / Low value,False
+C0366,221,2,165.26999999999998,1,1,1,3,Lost / Low value,True
+C0367,33,3,646.33,3,1,2,6,Potential,False
+C0368,29,4,505.78999999999996,3,2,2,7,Potential,False
+C0369,155,6,1978.44,1,3,4,8,Loyal,False
+C0370,84,5,708.19,2,2,2,6,At Risk,False
+C0371,456,2,197.07,1,1,1,3,Lost / Low value,True
+C0372,24,6,980.74,3,3,3,9,Loyal,False
+C0373,10,5,944.3899999999999,4,2,3,9,Loyal,False
+C0374,17,12,2822.46,4,4,4,12,Champions,False
+C0375,78,8,2230.98,2,4,4,10,Champions,False
+C0376,64,3,560.19,2,1,2,5,Lost / Low value,False
+C0377,11,3,275.21999999999997,4,1,1,6,Potential,False
+C0378,91,3,207.18,2,1,1,4,Lost / Low value,False
+C0379,7,5,954.12,4,2,3,9,Loyal,False
+C0380,31,19,2918.67,3,4,4,11,Champions,False
+C0381,135,8,1843.3,2,4,4,10,Champions,False
+C0382,6,4,706.36,4,2,2,8,Loyal,False
+C0383,289,2,413.64,1,1,2,4,Lost / Low value,True
+C0384,42,6,2126.18,3,3,4,10,Champions,False
+C0385,441,2,241.39999999999998,1,1,1,3,Lost / Low value,True
+C0386,23,6,853.5799999999999,3,3,3,9,Loyal,False
+C0387,139,7,1033.82,1,3,3,7,At Risk,False
+C0388,153,1,128.58,1,1,1,3,Lost / Low value,False
+C0389,181,2,407.06,1,1,2,4,Lost / Low value,True
+C0390,66,6,799.1,2,3,3,8,Loyal,False
+C0391,47,7,777.56,3,3,3,9,Loyal,False
+C0392,77,3,1122.5,2,1,3,6,At Risk,False
+C0393,125,2,158.61,2,1,1,4,Lost / Low value,False
+C0394,172,1,439.2,1,1,2,4,Lost / Low value,False
+C0395,36,2,310.65999999999997,3,1,1,5,Lost / Low value,False
+C0396,53,3,163.54000000000002,3,1,1,5,Lost / Low value,False
+C0397,19,15,2200.21,4,4,4,12,Champions,False
+C0398,290,4,742.3100000000001,1,2,2,5,Lost / Low value,True
+C0399,48,8,934.54,3,4,3,10,Champions,False
+C0400,1,15,3235.84,4,4,4,12,Champions,False
+C0401,17,24,5361.58,4,4,4,12,Champions,False
+C0402,399,1,26.17,1,1,1,3,Lost / Low value,True
+C0403,77,8,1366.9099999999999,2,4,4,10,Champions,False
+C0404,4,3,258.81,4,1,1,6,Potential,False
+C0405,92,5,732.15,2,2,2,6,At Risk,False
+C0407,172,3,555.6500000000001,1,1,2,4,Lost / Low value,False
+C0408,231,3,133.28,1,1,1,3,Lost / Low value,True
+C0409,107,4,258.64,2,2,1,5,Lost / Low value,False
+C0410,15,10,1089.04,4,4,3,11,Champions,False
+C0411,57,9,1248.0700000000002,2,4,3,9,Loyal,False
+C0412,199,2,353.42,1,1,1,3,Lost / Low value,True
+C0413,108,6,1891.03,2,3,4,9,Loyal,False
+C0414,59,5,372.38,2,2,1,5,Lost / Low value,False
+C0415,161,3,111.05000000000001,1,1,1,3,Lost / Low value,False
+C0416,6,7,1683.5500000000002,4,3,4,11,Champions,False
+C0417,650,1,64.6,1,1,1,3,Lost / Low value,True
+C0418,4,11,2623.15,4,4,4,12,Champions,False
+C0419,23,7,1246.74,3,3,3,9,Loyal,False
+C0421,102,1,46.4,2,1,1,4,Lost / Low value,False
+C0422,14,29,5525.16,4,4,4,12,Champions,False
+C0423,49,7,724.36,3,3,2,8,Loyal,False
+C0424,11,15,1827.6399999999999,4,4,4,12,Champions,False
+C0425,520,2,80.39,1,1,1,3,Lost / Low value,True
+C0426,96,6,1287.85,2,3,3,8,Loyal,False
+C0427,20,6,1109.47,4,3,3,10,Champions,False
+C0428,197,1,173.72,1,1,1,3,Lost / Low value,True
+C0429,106,4,551.9300000000001,2,2,2,6,At Risk,False
+C0430,207,9,2973.6,1,4,4,9,Loyal,True
+C0431,90,5,1314.02,2,3,3,8,Loyal,False
+C0432,126,6,696.94,2,3,2,7,At Risk,False
+C0433,18,10,1054.6,4,4,3,11,Champions,False
+C0434,86,11,1182.97,2,4,3,9,Loyal,False
+C0435,49,7,1038.73,3,3,3,9,Loyal,False
+C0436,6,25,3125.04,4,4,4,12,Champions,False
+C0437,25,10,1635.94,3,4,4,11,Champions,False
+C0438,1,16,1646.7,4,4,4,12,Champions,False
+C0439,36,7,608.05,3,3,2,8,Loyal,False
+C0440,17,14,2127.66,4,4,4,12,Champions,False
+C0441,88,4,450.35,2,2,2,6,At Risk,False
+C0442,14,7,1045.26,4,3,3,10,Champions,False
+C0443,15,9,1425.18,4,4,4,12,Champions,False
+C0444,109,4,671.87,2,2,2,6,At Risk,False
+C0445,9,5,629.22,4,3,2,9,Loyal,False
+C0446,1,9,1151.19,4,4,3,11,Champions,False
+C0448,67,9,1311.12,2,4,3,9,Loyal,False
+C0449,31,6,712.25,3,3,2,8,Loyal,False
+C0450,9,59,8803.69,4,4,4,12,Champions,False
+C0451,198,3,677.45,1,1,2,4,Lost / Low value,True
+C0452,163,3,621.2099999999999,1,1,2,4,Lost / Low value,False
+C0453,19,21,3453.02,4,4,4,12,Champions,False
+C0454,144,3,691.97,1,1,2,4,Lost / Low value,False
+C0455,32,4,691.88,3,2,2,7,Potential,False
+C0456,31,4,709.1,3,2,2,7,Potential,False
+C0457,56,3,2324.82,3,1,4,8,Loyal,False
+C0458,139,9,2110.32,1,4,4,9,Loyal,False
+C0459,160,5,523.26,1,3,2,6,At Risk,False
+C0460,385,2,196.36,1,1,1,3,Lost / Low value,True
+C0461,429,1,49.2,1,1,1,3,Lost / Low value,True
+C0462,21,8,1100.53,4,4,3,11,Champions,False
+C0463,264,4,433.95,1,2,2,5,Lost / Low value,True
+C0464,6,4,331.18,4,2,1,7,Potential,False
+C0466,191,2,144.76,1,1,1,3,Lost / Low value,True
+C0467,36,5,1017.16,3,3,3,9,Loyal,False
+C0468,227,2,120.47,1,1,1,3,Lost / Low value,True
+C0469,23,11,2077.05,3,4,4,11,Champions,False
+C0470,250,2,259.92,1,1,1,3,Lost / Low value,True
+C0471,18,7,1768.38,4,3,4,11,Champions,False
+C0472,80,6,534.31,2,3,2,7,At Risk,False
+C0473,276,3,254.31,1,1,1,3,Lost / Low value,True
+C0474,45,7,2060.14,3,3,4,10,Champions,False
+C0475,30,7,1421.19,3,3,4,10,Champions,False
+C0476,356,3,451.23,1,1,2,4,Lost / Low value,True
+C0477,32,1,96.03,3,1,1,5,Lost / Low value,False
+C0478,39,5,940.25,3,3,3,9,Loyal,False
+C0479,21,6,2105.12,4,3,4,11,Champions,False
+C0480,135,3,680.45,2,1,2,5,Lost / Low value,False
+C0481,49,6,1106.8500000000001,3,3,3,9,Loyal,False
+C0482,125,3,273.89,2,1,1,4,Lost / Low value,False
+C0483,24,3,229.16,3,1,1,5,Lost / Low value,False
+C0484,20,25,3567.66,4,4,4,12,Champions,False
+C0485,134,6,703.29,2,3,2,7,At Risk,False
+C0486,11,29,4313.13,4,4,4,12,Champions,False
+C0487,19,2,84.92,4,1,1,6,Potential,False
+C0488,11,25,3782.8,4,4,4,12,Champions,False
+C0489,47,4,292.46,3,2,1,6,Potential,False
+C0490,61,4,530.0,2,2,2,6,At Risk,False
+C0491,81,3,359.72,2,1,1,4,Lost / Low value,False
+C0492,177,5,512.19,1,3,2,6,At Risk,False
+C0493,118,5,598.15,2,3,2,7,At Risk,False
+C0494,97,3,253.03,2,1,1,4,Lost / Low value,False
+C0495,48,4,693.0,3,2,2,7,Potential,False
+C0496,197,2,449.79,1,1,2,4,Lost / Low value,True
+C0497,8,9,1114.04,4,4,3,11,Champions,False
+C0498,11,9,2155.72,4,4,4,12,Champions,False
+C0499,160,2,455.18999999999994,1,1,2,4,Lost / Low value,False
+C0500,86,7,639.99,2,3,2,7,At Risk,False
+C0501,70,3,154.28,2,2,1,5,Lost / Low value,False
+C0502,4,17,3748.21,4,4,4,12,Champions,False
+C0503,67,4,294.75,2,2,1,5,Lost / Low value,False
+C0504,21,5,556.0600000000001,4,3,2,9,Loyal,False
+C0505,116,5,843.59,2,3,3,8,Loyal,False
+C0506,2,3,614.26,4,2,2,8,Loyal,False
+C0507,42,2,78.1,3,1,1,5,Lost / Low value,False
+C0508,293,2,388.87,1,1,1,3,Lost / Low value,True
+C0509,19,10,1457.68,4,4,4,12,Champions,False
+C0510,20,4,370.38,4,2,1,7,Potential,False
+C0511,158,3,868.29,1,2,3,6,At Risk,False
+C0512,150,3,862.04,1,2,3,6,At Risk,False
+C0513,13,5,634.31,4,3,2,9,Loyal,False
+C0514,147,4,411.51,1,2,2,5,Lost / Low value,False
+C0515,76,6,569.8499999999999,2,3,2,7,At Risk,False
+C0516,326,2,207.91000000000003,1,1,1,3,Lost / Low value,True
+C0517,83,3,699.12,2,2,2,6,At Risk,False
+C0518,25,8,1608.32,3,4,4,11,Champions,False
+C0519,16,25,3031.71,4,4,4,12,Champions,False
+C0521,63,6,662.3,2,3,2,7,At Risk,False
+C0522,271,2,103.22,1,1,1,3,Lost / Low value,True
+C0523,35,2,367.61,3,1,1,5,Lost / Low value,False
+C0524,242,5,332.67,1,3,1,5,Lost / Low value,True
+C0525,67,22,4018.1400000000003,2,4,4,10,Champions,False
+C0526,3,33,5639.42,4,4,4,12,Champions,False
+C0527,342,1,369.62,1,1,1,3,Lost / Low value,True
+C0528,30,12,2280.01,3,4,4,11,Champions,False
+C0529,303,1,66.79,1,1,1,3,Lost / Low value,True
+C0530,33,12,3906.81,3,4,4,11,Champions,False
+C0531,21,12,1536.61,4,4,4,12,Champions,False
+C0532,421,4,1077.03,1,2,3,6,At Risk,True
+C0533,14,5,611.62,4,3,2,9,Loyal,False
+C0534,130,2,160.3,2,1,1,4,Lost / Low value,False
+C0535,16,9,1810.09,4,4,4,12,Champions,False
+C0536,79,5,1226.44,2,3,3,8,Loyal,False
+C0537,18,4,488.0,4,2,2,8,Loyal,False
+C0538,12,10,1236.13,4,4,3,11,Champions,False
+C0539,165,2,371.91,1,1,1,3,Lost / Low value,False
+C0540,69,9,1952.2,2,4,4,10,Champions,False
+C0541,270,1,211.95,1,1,1,3,Lost / Low value,True
+C0542,59,3,301.11,2,2,1,5,Lost / Low value,False
+C0543,110,6,629.11,2,3,2,7,At Risk,False
+C0544,47,6,1094.57,3,3,3,9,Loyal,False
+C0545,47,8,886.83,3,4,3,10,Champions,False
+C0546,190,1,23.57,1,1,1,3,Lost / Low value,True
+C0547,89,3,1327.51,2,2,3,7,At Risk,False
+C0548,129,4,478.49,2,2,2,6,At Risk,False
+C0549,72,2,294.97,2,1,1,4,Lost / Low value,False
+C0550,15,15,2364.75,4,4,4,12,Champions,False
+C0551,178,3,472.29999999999995,1,2,2,5,Lost / Low value,False
+C0552,38,7,1501.51,3,3,4,10,Champions,False
+C0553,77,3,158.39000000000001,2,2,1,5,Lost / Low value,False
+C0554,15,9,1985.27,4,4,4,12,Champions,False
+C0555,28,6,773.98,3,3,3,9,Loyal,False
+C0556,141,6,872.81,1,3,3,7,At Risk,False
+C0557,11,9,1137.78,4,4,3,11,Champions,False
+C0558,37,3,496.33,3,2,2,7,Potential,False
+C0559,4,3,455.15999999999997,4,2,2,8,Loyal,False
+C0560,22,1,301.4,3,1,1,5,Lost / Low value,False
+C0561,409,3,572.8499999999999,1,2,2,5,Lost / Low value,True
+C0562,321,3,337.32,1,2,1,4,Lost / Low value,True
+C0563,72,1,365.56,2,1,1,4,Lost / Low value,False
+C0564,134,1,29.19,2,1,1,4,Lost / Low value,False
+C0565,159,1,124.03,1,1,1,3,Lost / Low value,False
+C0566,50,6,840.95,3,3,3,9,Loyal,False
+C0567,1,46,7322.54,4,4,4,12,Champions,False
+C0568,63,5,687.88,2,3,2,7,At Risk,False
+C0569,117,4,712.38,2,2,2,6,At Risk,False
+C0570,1,4,484.41,4,2,2,8,Loyal,False
+C0571,55,5,552.98,3,3,2,8,Loyal,False
+C0572,335,1,186.13,1,1,1,3,Lost / Low value,True
+C0573,18,3,461.28,4,2,2,8,Loyal,False
+C0574,30,6,638.41,3,3,2,8,Loyal,False
+C0575,66,6,1901.17,2,3,4,9,Loyal,False
+C0576,148,7,1220.98,1,3,3,7,At Risk,False
+C0577,51,11,1575.28,3,4,4,11,Champions,False
+C0578,183,5,536.4300000000001,1,3,2,6,At Risk,True
+C0579,193,2,806.7900000000001,1,1,3,5,Lost / Low value,True
+C0580,3,6,1733.55,4,3,4,11,Champions,False
+C0581,470,2,128.95999999999998,1,1,1,3,Lost / Low value,True
+C0582,181,6,576.7,1,3,2,6,At Risk,True
+C0583,23,8,1278.77,3,4,3,10,Champions,False
+C0584,288,5,697.03,1,3,2,6,At Risk,True
+C0585,26,4,303.71000000000004,3,2,1,6,Potential,False
+C0586,39,5,1024.22,3,3,3,9,Loyal,False
+C0587,47,6,1744.0900000000001,3,3,4,10,Champions,False
+C0588,30,27,4339.38,3,4,4,11,Champions,False
+C0590,162,2,235.01,1,1,1,3,Lost / Low value,False
+C0591,183,2,133.72,1,1,1,3,Lost / Low value,True
+C0592,206,9,1242.75,1,4,3,8,Loyal,True
+C0593,2,23,3145.17,4,4,4,12,Champions,False
+C0594,107,3,195.25,2,2,1,5,Lost / Low value,False
+C0596,452,4,310.34,1,2,1,4,Lost / Low value,True
+C0597,21,10,1812.01,4,4,4,12,Champions,False
+C0598,3,64,9171.37,4,4,4,12,Champions,False
+C0599,81,1,614.4,2,1,2,5,Lost / Low value,False
+C0600,160,6,979.21,1,3,3,7,At Risk,False
+C0601,38,4,233.47,3,2,1,6,Potential,False
+C0602,124,4,838.88,2,2,3,7,At Risk,False
+C0603,88,2,914.97,2,1,3,6,At Risk,False
+C0604,164,16,3345.36,1,4,4,9,Loyal,False
+C0605,55,9,1202.45,3,4,3,10,Champions,False
+C0606,36,7,669.68,3,3,2,8,Loyal,False
+C0607,48,4,357.72,3,2,1,6,Potential,False
+C0608,6,6,1058.56,4,3,3,10,Champions,False
+C0609,51,7,1436.08,3,3,4,10,Champions,False
+C0610,36,6,910.06,3,3,3,9,Loyal,False
+C0611,251,1,31.46,1,1,1,3,Lost / Low value,True
+C0612,50,3,1442.94,3,2,4,9,Loyal,False
+C0613,318,4,452.47,1,2,2,5,Lost / Low value,True
+C0614,105,7,1384.32,2,3,4,9,Loyal,False
+C0615,50,9,1699.16,3,4,4,11,Champions,False
+C0616,59,7,889.63,2,3,3,8,Loyal,False
+C0617,221,6,1381.56,1,3,4,8,Loyal,True
+C0618,189,6,802.03,1,3,3,7,At Risk,True
+C0619,4,33,4988.58,4,4,4,12,Champions,False
+C0620,20,20,3697.98,4,4,4,12,Champions,False
+C0621,72,5,1065.11,2,3,3,8,Loyal,False
+C0622,9,2,163.81,4,1,1,6,Potential,False
+C0623,98,1,25.41,2,1,1,4,Lost / Low value,False
+C0624,89,1,189.57,2,1,1,4,Lost / Low value,False
+C0625,70,13,1604.6299999999999,2,4,4,10,Champions,False
+C0626,61,5,609.21,2,3,2,7,At Risk,False
+C0627,28,3,1127.3700000000001,3,2,3,8,Loyal,False
+C0628,37,8,1342.72,3,4,3,10,Champions,False
+C0629,113,5,620.8100000000001,2,3,2,7,At Risk,False
+C0630,141,5,841.01,1,3,3,7,At Risk,False
+C0631,32,8,1371.93,3,4,4,11,Champions,False
+C0632,96,4,885.6699999999998,2,2,3,7,At Risk,False
+C0633,80,6,2239.85,2,3,4,9,Loyal,False
+C0634,14,3,103.82,4,2,1,7,Potential,False
+C0635,200,8,1701.1599999999999,1,4,4,9,Loyal,True
+C0636,41,12,1559.76,3,4,4,11,Champions,False
+C0637,74,3,278.71,2,2,1,5,Lost / Low value,False
+C0638,32,31,4597.46,3,4,4,11,Champions,False
+C0639,56,9,1815.07,3,4,4,11,Champions,False
+C0640,10,5,756.92,4,3,2,9,Loyal,False
+C0641,114,5,991.21,2,3,3,8,Loyal,False
+C0642,604,1,53.64,1,1,1,3,Lost / Low value,True
+C0643,21,13,1655.82,4,4,4,12,Champions,False
+C0644,20,4,609.06,4,2,2,8,Loyal,False
+C0645,2,1,97.3,4,1,1,6,Potential,False
+C0646,249,5,458.16,1,3,2,6,At Risk,True
+C0647,15,9,1677.27,4,4,4,12,Champions,False
+C0648,13,11,1547.83,4,4,4,12,Champions,False
+C0649,3,37,5834.42,4,4,4,12,Champions,False
+C0650,81,6,1509.13,2,3,4,9,Loyal,False
+C0651,31,2,375.28000000000003,3,1,1,5,Lost / Low value,False
+C0652,48,15,1853.24,3,4,4,11,Champions,False
+C0653,203,2,128.68,1,1,1,3,Lost / Low value,True
+C0654,51,2,295.24,3,1,1,5,Lost / Low value,False
+C0655,81,2,96.44,2,1,1,4,Lost / Low value,False
+C0656,332,4,887.2,1,2,3,6,At Risk,True
+C0657,361,6,1731.6200000000001,1,3,4,8,Loyal,True
+C0658,94,5,1467.03,2,3,4,9,Loyal,False
+C0659,31,11,2074.71,3,4,4,11,Champions,False
+C0660,36,5,488.69,3,3,2,8,Loyal,False
+C0661,203,4,304.76,1,2,1,4,Lost / Low value,True
+C0662,35,1,48.52,3,1,1,5,Lost / Low value,False
+C0663,261,2,190.73,1,1,1,3,Lost / Low value,True
+C0664,20,5,956.9100000000001,4,3,3,10,Champions,False
+C0665,258,6,512.46,1,3,2,6,At Risk,True
+C0666,4,44,6757.63,4,4,4,12,Champions,False
+C0667,14,15,3301.6,4,4,4,12,Champions,False
+C0668,15,42,6429.59,4,4,4,12,Champions,False
+C0669,22,7,825.2,3,3,3,9,Loyal,False
+C0670,60,4,829.36,2,2,3,7,At Risk,False
+C0671,70,3,803.22,2,2,3,7,At Risk,False
+C0672,37,6,860.81,3,3,3,9,Loyal,False
+C0673,64,3,1017.1800000000001,2,2,3,7,At Risk,False
+C0675,18,2,83.65,4,1,1,6,Potential,False
+C0676,29,9,1958.25,3,4,4,11,Champions,False
+C0677,5,5,1457.03,4,3,4,11,Champions,False
+C0678,102,6,1033.8,2,3,3,8,Loyal,False
+C0679,3,10,3012.49,4,4,4,12,Champions,False
+C0680,1,5,1712.6599999999999,4,3,4,11,Champions,False
+C0681,86,7,1728.8500000000001,2,3,4,9,Loyal,False
+C0682,32,5,954.47,3,3,3,9,Loyal,False
+C0683,23,6,489.1,3,3,2,8,Loyal,False
+C0684,31,15,2512.55,3,4,4,11,Champions,False
+C0685,2,8,1813.8899999999999,4,4,4,12,Champions,False
+C0686,9,6,628.8199999999999,4,3,2,9,Loyal,False
+C0687,50,6,959.62,3,3,3,9,Loyal,False
+C0688,26,8,1376.5500000000002,3,4,4,11,Champions,False
+C0689,65,2,407.31,2,1,2,5,Lost / Low value,False
+C0690,68,2,142.0,2,1,1,4,Lost / Low value,False
+C0691,17,8,719.1800000000001,4,4,2,10,Champions,False
+C0692,44,4,1469.53,3,2,4,9,Loyal,False
+C0693,200,3,282.59000000000003,1,2,1,4,Lost / Low value,True
+C0694,447,1,187.2,1,1,1,3,Lost / Low value,True
+C0695,202,2,171.20999999999998,1,1,1,3,Lost / Low value,True
+C0696,22,3,333.76,3,2,1,6,Potential,False
+C0697,515,1,751.86,1,1,2,4,Lost / Low value,True
+C0698,160,3,327.86,1,2,1,4,Lost / Low value,False
+C0699,143,4,1229.96,1,2,3,6,At Risk,False
+C0700,82,5,747.4,2,3,2,7,At Risk,False
+C0701,171,5,671.83,1,3,2,6,At Risk,False
+C0702,117,8,961.53,2,4,3,9,Loyal,False
+C0703,2,11,2095.72,4,4,4,12,Champions,False
+C0704,38,5,461.74,3,3,2,8,Loyal,False
+C0705,372,3,238.95999999999998,1,2,1,4,Lost / Low value,True
+C0706,95,5,453.19,2,3,2,7,At Risk,False
+C0707,163,5,373.55,1,3,1,5,Lost / Low value,False
+C0708,67,5,439.61,2,3,2,7,At Risk,False
+C0709,11,12,1771.69,4,4,4,12,Champions,False
+C0710,7,21,3863.69,4,4,4,12,Champions,False
+C0711,276,1,135.69,1,1,1,3,Lost / Low value,True
+C0712,85,5,631.55,2,3,2,7,At Risk,False
+C0713,36,3,372.10999999999996,3,2,1,6,Potential,False
+C0714,177,2,1326.16,1,1,3,5,Lost / Low value,False
+C0715,111,3,692.48,2,2,2,6,At Risk,False
+C0716,28,2,440.6,3,1,2,6,Potential,False
+C0717,46,6,1562.22,3,3,4,10,Champions,False
+C0718,28,5,895.69,3,3,3,9,Loyal,False
+C0719,11,7,1269.52,4,3,3,10,Champions,False
+C0720,39,10,1323.21,3,4,3,10,Champions,False
+C0721,202,2,1431.43,1,1,4,6,At Risk,True
+C0722,139,2,329.07,1,1,1,3,Lost / Low value,False
+C0723,1,30,5474.43,4,4,4,12,Champions,False
+C0724,17,6,614.71,4,3,2,9,Loyal,False
+C0725,53,6,1335.52,3,3,3,9,Loyal,False
+C0726,434,1,178.68,1,1,1,3,Lost / Low value,True
+C0727,4,1,71.59,4,1,1,6,Potential,False
+C0728,248,4,517.39,1,2,2,5,Lost / Low value,True
+C0729,224,1,65.01,1,1,1,3,Lost / Low value,True
+C0730,40,5,356.92,3,3,1,7,Potential,False
+C0731,202,2,468.21000000000004,1,1,2,4,Lost / Low value,True
+C0732,3,4,191.37,4,2,1,7,Potential,False
+C0733,160,3,624.28,1,2,2,5,Lost / Low value,False
+C0734,90,4,1470.46,2,2,4,8,Loyal,False
+C0735,29,5,350.94,3,3,1,7,Potential,False
+C0736,29,13,2949.9100000000003,3,4,4,11,Champions,False
+C0737,15,16,4077.89,4,4,4,12,Champions,False
+C0738,79,1,13.84,2,1,1,4,Lost / Low value,False
+C0739,214,2,131.10999999999999,1,1,1,3,Lost / Low value,True
+C0740,377,1,136.14,1,1,1,3,Lost / Low value,True
+C0741,207,2,284.34,1,1,1,3,Lost / Low value,True
+C0742,28,9,2037.4299999999998,3,4,4,11,Champions,False
+C0743,3,22,2425.59,4,4,4,12,Champions,False
+C0744,74,6,940.99,2,3,3,8,Loyal,False
+C0745,96,8,1511.03,2,4,4,10,Champions,False
+C0746,10,47,9827.11,4,4,4,12,Champions,False
+C0747,255,2,276.65999999999997,1,1,1,3,Lost / Low value,True
+C0748,151,13,1997.0700000000002,1,4,4,9,Loyal,False
+C0749,53,8,549.38,3,4,2,9,Loyal,False
+C0750,68,4,1164.28,2,2,3,7,At Risk,False
+C0751,525,1,204.12,1,1,1,3,Lost / Low value,True
+C0752,3,24,5071.92,4,4,4,12,Champions,False
+C0753,136,5,917.42,2,3,3,8,Loyal,False
+C0754,2,3,356.73999999999995,4,2,1,7,Potential,False
+C0755,30,2,159.5,3,1,1,5,Lost / Low value,False
+C0756,98,3,125.9,2,2,1,5,Lost / Low value,False
+C0757,1,13,2272.12,4,4,4,12,Champions,False
+C0758,122,3,516.96,2,2,2,6,At Risk,False
+C0759,7,4,819.6600000000001,4,2,3,9,Loyal,False
+C0760,24,5,457.74,3,3,2,8,Loyal,False
+C0761,34,6,622.38,3,3,2,8,Loyal,False
+C0762,125,2,134.79,2,1,1,4,Lost / Low value,False
+C0763,2,6,582.94,4,3,2,9,Loyal,False
+C0764,21,13,1927.81,4,4,4,12,Champions,False
+C0765,94,7,1636.45,2,3,4,9,Loyal,False
+C0766,11,10,1779.51,4,4,4,12,Champions,False
+C0767,9,3,496.8,4,2,2,8,Loyal,False
+C0768,14,6,999.4599999999999,4,3,3,10,Champions,False
+C0769,124,2,101.63,2,1,1,4,Lost / Low value,False
+C0770,10,10,2457.71,4,4,4,12,Champions,False
+C0771,5,2,118.25,4,1,1,6,Potential,False
+C0772,2,15,1640.43,4,4,4,12,Champions,False
+C0773,157,2,657.09,1,1,2,4,Lost / Low value,False
+C0774,8,9,683.28,4,4,2,10,Champions,False
+C0775,31,7,1350.0,3,3,3,9,Loyal,False
+C0776,93,2,202.04000000000002,2,1,1,4,Lost / Low value,False
+C0777,16,3,471.88,4,2,2,8,Loyal,False
+C0778,107,3,289.61,2,2,1,5,Lost / Low value,False
+C0779,249,3,666.5699999999999,1,2,2,5,Lost / Low value,True
+C0780,53,1,339.38,3,1,1,5,Lost / Low value,False
+C0781,199,1,72.88,1,1,1,3,Lost / Low value,True
+C0782,141,3,355.07,1,2,1,4,Lost / Low value,False
+C0783,245,5,1199.3600000000001,1,3,3,7,At Risk,True
+C0784,94,4,418.91,2,2,2,6,At Risk,False
+C0785,244,4,212.97,1,2,1,4,Lost / Low value,True
+C0786,151,8,916.96,1,4,3,8,Loyal,False
+C0787,202,6,635.39,1,3,2,6,At Risk,True
+C0788,29,3,169.56,3,2,1,6,Potential,False
+C0789,18,3,331.93,4,2,1,7,Potential,False
+C0790,2,6,982.07,4,3,3,10,Champions,False
+C0791,33,4,1880.8400000000001,3,2,4,9,Loyal,False
+C0792,5,21,4386.04,4,4,4,12,Champions,False
+C0793,41,1,60.63,3,1,1,5,Lost / Low value,False
+C0794,84,11,2460.03,2,4,4,10,Champions,False
+C0795,14,7,1599.18,4,3,4,11,Champions,False
+C0796,128,1,433.86,2,1,2,5,Lost / Low value,False
+C0797,35,15,1596.25,3,4,4,11,Champions,False
+C0798,141,3,394.21000000000004,1,2,1,4,Lost / Low value,False
+C0799,15,11,1164.82,4,4,3,11,Champions,False
+C0800,293,3,210.0,1,2,1,4,Lost / Low value,True
+C0801,119,4,301.53000000000003,2,2,1,5,Lost / Low value,False
+C0802,340,2,388.49,1,1,1,3,Lost / Low value,True
+C0803,178,2,130.56,1,1,1,3,Lost / Low value,False
+C0804,144,4,551.14,1,2,2,5,Lost / Low value,False
+C0805,33,7,974.79,3,3,3,9,Loyal,False
+C0806,2,10,1116.05,4,4,3,11,Champions,False
+C0807,114,4,120.56,2,2,1,5,Lost / Low value,False
+C0808,42,5,1171.34,3,3,3,9,Loyal,False
+C0809,44,6,2539.31,3,3,4,10,Champions,False
+C0810,56,4,1153.32,3,2,3,8,Loyal,False
+C0811,18,6,880.1,4,3,3,10,Champions,False
+C0812,35,8,1115.29,3,4,3,10,Champions,False
+C0813,249,5,839.4300000000001,1,3,3,7,At Risk,True
+C0814,209,4,445.01,1,2,2,5,Lost / Low value,True
+C0815,271,3,1257.57,1,2,3,6,At Risk,True
+C0816,369,1,128.6,1,1,1,3,Lost / Low value,True
+C0817,543,2,1090.79,1,1,3,5,Lost / Low value,True
+C0818,8,2,326.24,4,1,1,6,Potential,False
+C0819,24,8,947.53,3,4,3,10,Champions,False
+C0820,207,3,952.6700000000001,1,2,3,6,At Risk,True
+C0821,419,2,868.4100000000001,1,1,3,5,Lost / Low value,True
+C0822,23,6,822.46,3,3,3,9,Loyal,False
+C0823,95,2,91.24,2,1,1,4,Lost / Low value,False
+C0824,22,9,1145.83,3,4,3,10,Champions,False
+C0825,393,3,756.83,1,2,2,5,Lost / Low value,True
+C0826,63,9,1590.6100000000001,2,4,4,10,Champions,False
+C0827,8,3,302.48,4,2,1,7,Potential,False
+C0829,195,3,845.75,1,2,3,6,At Risk,True
+C0830,111,9,1365.69,2,4,3,9,Loyal,False
+C0831,122,4,708.97,2,2,2,6,At Risk,False
+C0832,41,10,1989.03,3,4,4,11,Champions,False
+C0833,24,6,602.9499999999999,3,3,2,8,Loyal,False
+C0834,78,3,369.28999999999996,2,2,1,5,Lost / Low value,False
+C0835,10,7,806.55,4,3,3,10,Champions,False
+C0836,107,3,960.3299999999999,2,2,3,7,At Risk,False
+C0837,31,20,3127.23,3,4,4,11,Champions,False
+C0838,2,3,175.1,4,2,1,7,Potential,False
+C0839,37,22,4191.89,3,4,4,11,Champions,False
+C0840,56,9,3330.7200000000003,3,4,4,11,Champions,False
+C0841,18,14,2017.5,4,4,4,12,Champions,False
+C0842,28,7,661.98,3,3,2,8,Loyal,False
+C0843,142,3,1149.6100000000001,1,2,3,6,At Risk,False
+C0844,92,4,668.86,2,2,2,6,At Risk,False
+C0845,20,6,784.62,4,3,3,10,Champions,False
+C0846,174,5,1061.79,1,3,3,7,At Risk,False
+C0847,78,11,1504.23,2,4,4,10,Champions,False
+C0848,2,2,565.27,4,1,2,7,Potential,False
+C0849,17,5,618.24,4,3,2,9,Loyal,False
+C0850,181,6,1143.45,1,3,3,7,At Risk,True
+C0851,129,4,682.45,2,2,2,6,At Risk,False
+C0852,92,2,195.36,2,1,1,4,Lost / Low value,False
+C0853,7,9,1161.15,4,4,3,11,Champions,False
+C0854,31,19,2361.21,3,4,4,11,Champions,False
+C0855,61,3,415.93,2,2,2,6,At Risk,False
+C0856,32,5,1138.73,3,3,3,9,Loyal,False
+C0857,10,4,766.38,4,2,3,9,Loyal,False
+C0858,62,5,319.43,2,3,1,6,At Risk,False
+C0859,18,12,2930.64,4,4,4,12,Champions,False
+C0860,39,5,1016.97,3,3,3,9,Loyal,False
+C0861,49,7,1364.11,3,3,3,9,Loyal,False
+C0862,78,3,268.6,2,2,1,5,Lost / Low value,False
+C0863,65,7,1471.25,2,3,4,9,Loyal,False
+C0864,316,3,387.13,1,2,1,4,Lost / Low value,True
+C0865,3,1,471.76,4,1,2,7,Potential,False
+C0866,5,29,3754.31,4,4,4,12,Champions,False
+C0867,43,5,1122.54,3,3,3,9,Loyal,False
+C0868,203,2,262.78,1,1,1,3,Lost / Low value,True
+C0869,14,2,235.14,4,1,1,6,Potential,False
+C0870,94,5,716.91,2,3,2,7,At Risk,False
+C0871,17,2,731.6500000000001,4,1,2,7,Potential,False
+C0872,145,2,446.13,1,1,2,4,Lost / Low value,False
+C0873,12,3,474.96999999999997,4,2,2,8,Loyal,False
+C0874,5,21,3030.1,4,4,4,12,Champions,False
+C0875,2,4,425.14,4,2,2,8,Loyal,False
+C0876,27,3,400.29,3,2,2,7,Potential,False
+C0877,134,10,1203.49,2,4,3,9,Loyal,False
+C0878,75,3,493.79,2,2,2,6,At Risk,False
+C0879,269,4,780.5,1,2,3,6,At Risk,True
+C0880,54,6,925.49,3,3,3,9,Loyal,False
+C0881,130,4,600.5899999999999,2,2,2,6,At Risk,False
+C0882,8,6,595.03,4,3,2,9,Loyal,False
+C0883,34,4,879.4,3,2,3,8,Loyal,False
+C0884,61,3,1402.58,2,2,4,8,Loyal,False
+C0885,169,4,701.75,1,2,2,5,Lost / Low value,False
+C0886,29,6,1321.98,3,3,3,9,Loyal,False
+C0887,2,55,7157.349999999999,4,4,4,12,Champions,False
+C0888,208,7,1710.55,1,3,4,8,Loyal,True
+C0889,335,5,675.6800000000001,1,3,2,6,At Risk,True
+C0890,260,3,309.06,1,2,1,4,Lost / Low value,True
+C0891,233,2,1064.21,1,1,3,5,Lost / Low value,True
+C0892,5,7,1056.83,4,3,3,10,Champions,False
+C0893,36,5,829.62,3,3,3,9,Loyal,False
+C0894,35,7,876.31,3,3,3,9,Loyal,False
+C0895,35,7,820.8,3,3,3,9,Loyal,False
+C0896,79,3,378.05,2,2,1,5,Lost / Low value,False
+C0897,47,5,991.54,3,3,3,9,Loyal,False
+C0898,76,4,722.23,2,2,2,6,At Risk,False
+C0899,63,3,243.01000000000002,2,2,1,5,Lost / Low value,False
+C0900,20,2,215.53,4,1,1,6,Potential,False
+C0901,15,6,538.9399999999999,4,3,2,9,Loyal,False
+C0902,107,6,1483.37,2,3,4,9,Loyal,False
+C0903,89,5,543.78,2,3,2,7,At Risk,False
+C0904,71,6,756.31,2,3,2,7,At Risk,False
+C0905,7,7,509.11,4,3,2,9,Loyal,False
+C0906,392,2,82.91000000000001,1,1,1,3,Lost / Low value,True
+C0907,93,1,54.74,2,1,1,4,Lost / Low value,False
+C0908,70,3,271.41999999999996,2,2,1,5,Lost / Low value,False
+C0909,4,8,1645.0800000000002,4,4,4,12,Champions,False
+C0910,2,61,12261.12,4,4,4,12,Champions,False
+C0911,17,6,1093.92,4,3,3,10,Champions,False
+C0912,8,33,5466.79,4,4,4,12,Champions,False
+C0913,321,4,387.31,1,2,1,4,Lost / Low value,True
+C0914,297,2,448.51000000000005,1,1,2,4,Lost / Low value,True
+C0915,184,4,235.72,1,2,1,4,Lost / Low value,True
+C0916,408,1,342.62,1,1,1,3,Lost / Low value,True
+C0917,47,6,1288.21,3,3,3,9,Loyal,False
+C0918,2,4,454.83000000000004,4,2,2,8,Loyal,False
+C0919,253,4,756.81,1,2,2,5,Lost / Low value,True
+C0920,34,10,1553.92,3,4,4,11,Champions,False
+C0921,12,10,1013.16,4,4,3,11,Champions,False
+C0922,56,9,1255.16,3,4,3,10,Champions,False
+C0923,78,4,274.59000000000003,2,2,1,5,Lost / Low value,False
+C0924,98,4,356.17,2,2,1,5,Lost / Low value,False
+C0925,163,6,440.93,1,3,2,6,At Risk,False
+C0926,7,1,366.52,4,1,1,6,Potential,False
+C0927,21,3,492.66,4,2,2,8,Loyal,False
+C0928,173,8,665.13,1,4,2,7,At Risk,False
+C0929,138,6,1140.9,2,3,3,8,Loyal,False
+C0930,9,29,6152.96,4,4,4,12,Champions,False
+C0931,1,25,4715.79,4,4,4,12,Champions,False
+C0932,64,5,520.04,2,3,2,7,At Risk,False
+C0933,106,1,33.72,2,1,1,4,Lost / Low value,False
+C0934,1,452,75994.57,4,4,4,12,Champions,False
+C0935,549,1,239.28,1,1,1,3,Lost / Low value,True
+C0936,18,6,1042.67,4,3,3,10,Champions,False
+C0937,185,5,834.71,1,3,3,7,At Risk,True
+C0938,9,2,533.51,4,1,2,7,Potential,False
+C0939,13,16,2285.54,4,4,4,12,Champions,False
+C0941,137,7,1220.15,2,3,3,8,Loyal,False
+C0942,147,4,987.2,1,2,3,6,At Risk,False
+C0943,14,20,4100.7,4,4,4,12,Champions,False
+C0944,161,11,1699.5900000000001,1,4,4,9,Loyal,False
+C0945,11,5,544.1,4,3,2,9,Loyal,False
+C0946,110,6,344.96,2,3,1,6,At Risk,False
+C0947,28,6,853.28,3,3,3,9,Loyal,False
+C0948,24,7,1370.6100000000001,3,3,4,10,Champions,False
+C0949,8,36,10372.9,4,4,4,12,Champions,False
+C0950,39,4,1202.54,3,2,3,8,Loyal,False
+C0951,82,2,217.59,2,1,1,4,Lost / Low value,False
+C0952,126,3,281.58,2,2,1,5,Lost / Low value,False
+C0953,168,3,759.06,1,2,2,5,Lost / Low value,False
+C0954,3,14,1895.06,4,4,4,12,Champions,False
+C0955,1,6,794.15,4,3,3,10,Champions,False
+C0956,45,6,1057.9099999999999,3,3,3,9,Loyal,False
+C0957,17,24,4154.88,4,4,4,12,Champions,False
+C0958,72,2,107.02000000000001,2,1,1,4,Lost / Low value,False
+C0959,2,6,1235.94,4,3,3,10,Champions,False
+C0960,100,4,1211.1799999999998,2,2,3,7,At Risk,False
+C0961,105,3,416.18,2,2,2,6,At Risk,False
+C0962,428,2,145.32,1,1,1,3,Lost / Low value,True
+C0963,82,4,365.06,2,2,1,5,Lost / Low value,False
+C0964,240,1,82.02,1,1,1,3,Lost / Low value,True
+C0965,128,5,1447.0900000000001,2,3,4,9,Loyal,False
+C0966,288,3,219.4,1,2,1,4,Lost / Low value,True
+C0967,318,3,171.11,1,2,1,4,Lost / Low value,True
+C0968,93,15,1401.11,2,4,4,10,Champions,False
+C0969,155,3,109.64,1,2,1,4,Lost / Low value,False
+C0970,178,3,603.77,1,2,2,5,Lost / Low value,False
+C0971,47,3,527.36,3,2,2,7,Potential,False
+C0972,1,16,2864.35,4,4,4,12,Champions,False
+C0973,18,6,1030.3899999999999,4,3,3,10,Champions,False
+C0974,23,6,841.89,3,3,3,9,Loyal,False
+C0975,207,2,115.19,1,1,1,3,Lost / Low value,True
+C0976,225,3,1264.79,1,2,3,6,At Risk,True
+C0977,100,5,434.11,2,3,2,7,At Risk,False
+C0978,13,6,1574.96,4,3,4,11,Champions,False
+C0979,34,18,4391.42,3,4,4,11,Champions,False
+C0980,194,2,240.26999999999998,1,1,1,3,Lost / Low value,True
+C0981,147,2,426.44,1,1,2,4,Lost / Low value,False
+C0982,21,15,1935.74,4,4,4,12,Champions,False
+C0983,90,5,519.06,2,3,2,7,At Risk,False
+C0984,59,6,1298.06,2,3,3,8,Loyal,False
+C0985,318,4,637.98,1,2,2,5,Lost / Low value,True
+C0986,64,4,641.26,2,2,2,6,At Risk,False
+C0987,43,6,491.59000000000003,3,3,2,8,Loyal,False
+C0988,297,2,66.21000000000001,1,1,1,3,Lost / Low value,True
+C0989,29,12,1887.27,3,4,4,11,Champions,False
+C0990,26,7,596.99,3,3,2,8,Loyal,False
+C0991,5,10,918.72,4,4,3,11,Champions,False
+C0992,13,9,860.26,4,4,3,11,Champions,False
+C0993,2,3,480.65999999999997,4,2,2,8,Loyal,False
+C0994,25,7,569.29,3,3,2,8,Loyal,False
+C0995,61,3,1669.43,2,2,4,8,Loyal,False
+C0996,255,4,866.99,1,2,3,6,At Risk,True
+C0997,30,22,3741.41,3,4,4,11,Champions,False
+C0998,89,4,326.68,2,2,1,5,Lost / Low value,False
+C0999,47,8,709.99,3,4,2,9,Loyal,False
+C1001,96,2,245.74,2,1,1,4,Lost / Low value,False
+C1002,378,3,703.78,1,2,2,5,Lost / Low value,True
+C1003,28,2,197.63,3,1,1,5,Lost / Low value,False
+C1004,50,10,1694.82,3,4,4,11,Champions,False
+C1005,119,2,153.22,2,1,1,4,Lost / Low value,False
+C1006,78,9,1148.28,2,4,3,9,Loyal,False
+C1007,95,5,559.5,2,3,2,7,At Risk,False
+C1008,61,6,1631.33,2,3,4,9,Loyal,False
+C1009,39,91,18512.21,3,4,4,11,Champions,False
+C1010,21,11,1253.69,4,4,3,11,Champions,False
+C1011,24,12,2324.21,3,4,4,11,Champions,False
+C1012,484,3,645.34,1,2,2,5,Lost / Low value,True
+C1013,76,5,1000.76,2,3,3,8,Loyal,False
+C1014,5,6,638.58,4,3,2,9,Loyal,False
+C1015,107,16,3972.7000000000003,2,4,4,10,Champions,False
+C1016,139,4,250.07999999999998,1,2,1,4,Lost / Low value,False
+C1017,157,3,146.3,1,2,1,4,Lost / Low value,False
+C1018,102,4,399.47,2,2,2,6,At Risk,False
+C1019,62,6,747.01,2,3,2,7,At Risk,False
+C1020,8,50,7387.16,4,4,4,12,Champions,False
+C1021,126,3,191.45000000000002,2,2,1,5,Lost / Low value,False
+C1022,327,1,385.92,1,1,1,3,Lost / Low value,True
+C1023,2,15,2421.97,4,4,4,12,Champions,False
+C1024,77,4,711.05,2,2,2,6,At Risk,False
+C1025,54,3,160.11,3,2,1,6,Potential,False
+C1026,257,3,449.49,1,2,2,5,Lost / Low value,True
+C1027,15,2,387.79,4,1,1,6,Potential,False
+C1028,36,18,2914.02,3,4,4,11,Champions,False
+C1029,23,6,887.79,3,3,3,9,Loyal,False
+C1030,43,5,888.29,3,3,3,9,Loyal,False
+C1031,87,8,1925.79,2,4,4,10,Champions,False
+C1032,515,2,271.15999999999997,1,1,1,3,Lost / Low value,True
+C1033,34,4,380.5,3,2,1,6,Potential,False
+C1034,61,8,1338.0700000000002,2,4,3,9,Loyal,False
+C1035,85,8,1760.6,2,4,4,10,Champions,False
+C1036,9,13,2068.96,4,4,4,12,Champions,False
+C1037,120,4,520.26,2,2,2,6,At Risk,False
+C1038,26,5,367.97,3,3,1,7,Potential,False
+C1039,244,2,444.18,1,1,2,4,Lost / Low value,True
+C1040,84,10,2875.84,2,4,4,10,Champions,False
+C1041,2,63,11079.27,4,4,4,12,Champions,False
+C1042,2,4,293.77,4,2,1,7,Potential,False
+C1043,31,7,1388.3,3,3,4,10,Champions,False
+C1044,245,2,428.45,1,1,2,4,Lost / Low value,True
+C1045,56,3,643.39,3,2,2,7,Potential,False
+C1046,21,7,380.94,4,3,1,8,Loyal,False
+C1047,42,3,577.15,3,2,2,7,Potential,False
+C1049,56,30,5889.87,3,4,4,11,Champions,False
+C1050,74,5,686.8100000000001,2,3,2,7,At Risk,False
+C1051,6,15,2469.0699999999997,4,4,4,12,Champions,False
+C1052,2,21,4189.95,4,4,4,12,Champions,False
+C1053,322,1,657.3,1,1,2,4,Lost / Low value,True
+C1054,57,6,780.71,2,3,3,8,Loyal,False
+C1055,93,4,1310.8799999999999,2,2,3,7,At Risk,False
+C1056,44,9,1493.96,3,4,4,11,Champions,False
+C1057,182,2,148.54000000000002,1,1,1,3,Lost / Low value,True
+C1058,130,5,782.26,2,3,3,8,Loyal,False
+C1059,654,1,105.03,1,1,1,3,Lost / Low value,True
+C1060,39,11,734.9,3,4,2,9,Loyal,False
+C1061,99,4,845.05,2,2,3,7,At Risk,False
+C1062,12,4,758.16,4,2,2,8,Loyal,False
+C1063,51,5,1373.2199999999998,3,3,4,10,Champions,False
+C1064,11,5,467.74,4,3,2,9,Loyal,False
+C1065,51,5,884.49,3,3,3,9,Loyal,False
+C1066,4,7,1401.04,4,3,4,11,Champions,False
+C1067,67,4,815.27,2,2,3,7,At Risk,False
+C1068,16,6,735.06,4,3,2,9,Loyal,False
+C1069,1,22,3578.03,4,4,4,12,Champions,False
+C1070,30,8,1266.83,3,4,3,10,Champions,False
+C1071,10,17,4075.82,4,4,4,12,Champions,False
+C1072,25,6,1157.26,3,3,3,9,Loyal,False
+C1073,26,9,1098.19,3,4,3,10,Champions,False
+C1074,155,10,1163.25,1,4,3,8,Loyal,False
+C1075,77,4,782.57,2,2,3,7,At Risk,False
+C1076,43,3,469.69,3,2,2,7,Potential,False
+C1077,33,6,810.9200000000001,3,3,3,9,Loyal,False
+C1078,26,5,832.62,3,3,3,9,Loyal,False
+C1079,51,4,501.17,3,2,2,7,Potential,False
+C1081,3,7,2025.6200000000001,4,3,4,11,Champions,False
+C1082,104,3,451.21,2,2,2,6,At Risk,False
+C1083,42,5,423.85,3,3,2,8,Loyal,False
+C1084,165,3,587.67,1,2,2,5,Lost / Low value,False
+C1085,40,6,2607.96,3,3,4,10,Champions,False
+C1086,40,4,1220.62,3,2,3,8,Loyal,False
+C1087,159,1,107.3,1,1,1,3,Lost / Low value,False
+C1088,104,5,1076.29,2,3,3,8,Loyal,False
+C1089,95,5,562.23,2,3,2,7,At Risk,False
+C1091,331,1,230.98,1,1,1,3,Lost / Low value,True
+C1092,82,7,1354.99,2,3,3,8,Loyal,False
+C1093,44,3,134.11,3,2,1,6,Potential,False
+C1094,298,2,144.46,1,1,1,3,Lost / Low value,True
+C1095,12,3,233.99,4,2,1,7,Potential,False
+C1097,4,5,326.51,4,3,1,8,Loyal,False
+C1098,5,62,10493.5,4,4,4,12,Champions,False
+C1099,65,6,1546.4099999999999,2,3,4,9,Loyal,False
+C1100,108,11,2416.41,2,4,4,10,Champions,False
+C1101,48,5,1643.73,3,3,4,10,Champions,False
+C1102,159,2,430.22,1,1,2,4,Lost / Low value,False
+C1103,6,6,598.8100000000001,4,3,2,9,Loyal,False
+C1104,15,3,196.64,4,2,1,7,Potential,False
+C1105,109,6,1256.76,2,3,3,8,Loyal,False
+C1106,14,14,3147.39,4,4,4,12,Champions,False
+C1107,39,6,1818.0,3,3,4,10,Champions,False
+C1108,113,3,491.73,2,2,2,6,At Risk,False
+C1109,33,3,329.22,3,2,1,6,Potential,False
+C1110,60,2,46.59,2,1,1,4,Lost / Low value,False
+C1111,348,3,103.87,1,2,1,4,Lost / Low value,True
+C1112,23,13,2555.21,3,4,4,11,Champions,False
+C1113,198,3,316.06000000000006,1,2,1,4,Lost / Low value,True
+C1114,661,1,199.72,1,1,1,3,Lost / Low value,True
+C1115,35,26,4820.69,3,4,4,11,Champions,False
+C1116,156,9,1770.28,1,4,4,9,Loyal,False
+C1117,24,5,491.08,3,3,2,8,Loyal,False
+C1118,32,3,717.51,3,2,2,7,Potential,False
+C1119,221,2,135.47000000000003,1,1,1,3,Lost / Low value,True
+C1120,84,8,1487.23,2,4,4,10,Champions,False
+C1121,36,5,771.59,3,3,3,9,Loyal,False
+C1123,63,4,1034.0,2,2,3,7,At Risk,False
+C1124,184,2,126.02000000000001,1,1,1,3,Lost / Low value,True
+C1125,495,1,326.42,1,1,1,3,Lost / Low value,True
+C1126,103,1,362.68,2,1,1,4,Lost / Low value,False
+C1127,7,3,112.72,4,2,1,7,Potential,False
+C1128,46,7,608.59,3,3,2,8,Loyal,False
+C1129,79,7,1217.6,2,3,3,8,Loyal,False
+C1131,26,28,3937.56,3,4,4,11,Champions,False
+C1132,283,4,413.15,1,2,2,5,Lost / Low value,True
+C1133,218,3,308.29,1,2,1,4,Lost / Low value,True
+C1135,39,9,919.89,3,4,3,10,Champions,False
+C1136,60,3,155.45999999999998,2,2,1,5,Lost / Low value,False
+C1137,106,8,3196.95,2,4,4,10,Champions,False
+C1138,11,11,1599.05,4,4,4,12,Champions,False
+C1139,188,3,403.59,1,2,2,5,Lost / Low value,True
+C1140,1,121,19241.77,4,4,4,12,Champions,False
+C1141,222,1,305.85,1,1,1,3,Lost / Low value,True
+C1142,329,3,983.08,1,2,3,6,At Risk,True
+C1143,19,9,1581.36,4,4,4,12,Champions,False
+C1144,135,2,338.49,2,1,1,4,Lost / Low value,False
+C1145,320,2,402.26,1,1,2,4,Lost / Low value,True
+C1146,21,6,844.22,4,3,3,10,Champions,False
+C1147,216,2,57.65,1,1,1,3,Lost / Low value,True
+C1148,274,3,830.6,1,2,3,6,At Risk,True
+C1149,459,2,378.7,1,1,1,3,Lost / Low value,True
+C1150,228,2,59.54,1,1,1,3,Lost / Low value,True
+C1151,26,11,1865.36,3,4,4,11,Champions,False
+C1152,192,4,491.86,1,2,2,5,Lost / Low value,True
+C1153,36,9,1588.95,3,4,4,11,Champions,False
+C1154,320,2,191.72,1,1,1,3,Lost / Low value,True
+C1155,3,5,532.13,4,3,2,9,Loyal,False
+C1156,105,2,114.07999999999998,2,1,1,4,Lost / Low value,False
+C1157,40,16,2857.54,3,4,4,11,Champions,False
+C1159,58,4,699.23,2,2,2,6,At Risk,False
+C1160,24,4,426.92,3,2,2,7,Potential,False
+C1161,12,3,440.28999999999996,4,2,2,8,Loyal,False
+C1162,14,3,656.33,4,2,2,8,Loyal,False
+C1163,129,7,1364.36,2,3,3,8,Loyal,False
+C1164,7,2,108.09,4,1,1,6,Potential,False
+C1165,77,5,868.8299999999999,2,3,3,8,Loyal,False
+C1166,207,3,723.87,1,2,2,5,Lost / Low value,True
+C1167,10,5,1070.28,4,3,3,10,Champions,False
+C1168,23,8,667.85,3,4,2,9,Loyal,False
+C1169,77,6,628.27,2,3,2,7,At Risk,False
+C1170,137,2,706.97,2,1,2,5,Lost / Low value,False
+C1171,19,6,774.49,4,3,3,10,Champions,False
+C1172,156,3,424.85,1,2,2,5,Lost / Low value,False
+C1173,116,3,463.09000000000003,2,2,2,6,At Risk,False
+C1174,315,3,567.44,1,2,2,5,Lost / Low value,True
+C1175,126,4,139.14999999999998,2,2,1,5,Lost / Low value,False
+C1176,330,4,688.59,1,2,2,5,Lost / Low value,True
+C1177,52,8,1358.8600000000001,3,4,3,10,Champions,False
+C1178,40,4,784.98,3,2,3,8,Loyal,False
+C1179,23,13,1934.56,3,4,4,11,Champions,False
+C1180,482,3,259.68,1,2,1,4,Lost / Low value,True
+C1181,46,7,1236.7,3,3,3,9,Loyal,False
+C1182,8,2,246.91,4,1,1,6,Potential,False
+C1183,20,4,916.72,4,2,3,9,Loyal,False
+C1184,55,6,759.0999999999999,3,3,2,8,Loyal,False
+C1185,25,3,342.11,3,2,1,6,Potential,False
+C1186,48,5,962.3399999999999,3,3,3,9,Loyal,False
+C1187,44,3,448.81,3,2,2,7,Potential,False
+C1188,70,8,952.6600000000001,2,4,3,9,Loyal,False
+C1189,98,6,944.6,2,3,3,8,Loyal,False
+C1190,58,8,864.01,2,4,3,9,Loyal,False
+C1191,82,3,826.2900000000001,2,2,3,7,At Risk,False
+C1192,29,6,908.69,3,3,3,9,Loyal,False
+C1193,386,1,242.31,1,1,1,3,Lost / Low value,True
+C1194,1,10,2989.24,4,4,4,12,Champions,False
+C1195,393,2,303.70000000000005,1,1,1,3,Lost / Low value,True
+C1196,165,4,1075.0,1,2,3,6,At Risk,False
+C1197,11,8,1079.81,4,4,3,11,Champions,False
+C1198,6,4,1161.74,4,2,3,9,Loyal,False
+C1199,246,4,668.8,1,2,2,5,Lost / Low value,True

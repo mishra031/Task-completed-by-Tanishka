@@ -1,0 +1,6 @@
+segment,customers,revenue,avg_orders,avg_recency,revenue_share_%
+At Risk,151,116120.7,4.5,130.6,7.7
+Champions,330,983882.0,17.2,25.3,65.1
+Lost / Low value,337,108389.4,2.4,216.9,7.2
+Loyal,260,263227.3,5.9,56.1,17.4
+Potential,98,39786.0,3.2,24.5,2.6
